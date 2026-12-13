@@ -1,25 +1,25 @@
 # Olá, eu sou o Léo
 
-Trabalho com análise de dados, Business Intelligence e automação em Python. Tenho mais de dois anos de experiência em BI e Analytics, com atuação no tratamento de bases, construção de indicadores e acompanhamento de operações.
+Trabalho com Business Intelligence, análise de dados e automação de processos. Tenho mais de dois anos de experiência na área, atuando com tratamento de bases, desenvolvimento de dashboards e acompanhamento de indicadores.
 
-Na EVER Trade Marketing, trabalhei com dados da operação da NIVEA/Beiersdorf. Desenvolvi dashboards em Power BI, tratei e validei informações e automatizei rotinas de atualização e consolidação, em contato com equipes de campo e back-office.
+Na EVER Trade Marketing, trabalhei com dados da operação da NIVEA/Beiersdorf. Desenvolvi dashboards em Power BI, tratei e validei informações e automatizei rotinas de atualização e consolidação de dados, em contato com equipes de campo e back-office.
 
-Uso Python para automatizar tarefas e integrar serviços, e SQL para consultar e organizar dados. Também estudo integração, transformação e qualidade de dados para melhorar as soluções que desenvolvo.
+Utilizo Power BI, Excel e SQL para tratamento e análise de dados, além de Python para automatizar tarefas e integrar serviços. Também trabalho com Power Query, DAX e modelagem de dados.
 
 Sou formado em Segurança da Informação pelo Senac São Paulo.
 
-## Projeto principal
+## Projetos
 
-### [Retail Execution Analytics](https://github.com/leomtsantos/retail-execution-analytics)
+### [Análise de execução no varejo](https://github.com/leomtsantos/retail-execution-analytics)
 
-Análise de execução no varejo com Power BI, Power Query, DAX e modelagem dimensional, construída a partir de um problema que conheci trabalhando com BI em Trade Marketing.
+Case desenvolvido a partir de um problema que conheci trabalhando com BI em Trade Marketing.
 
-O relatório compara o planejado com o executado e permite investigar gaps por tarefa, regional, canal e causa. Reúne uma visão executiva e uma página de análise dos desvios.
+O relatório compara o planejado com o executado e permite investigar desvios por tarefa, regional, canal e causa. Reúne uma visão executiva e uma página de análise dos gaps.
 
-O case foi desenvolvido do zero com dados 100% sintéticos, sem utilizar dados ou materiais confidenciais da empresa. As bases, o projeto Power BI e a documentação estão no repositório.
+Foi desenvolvido em Power BI, com Power Query, DAX e modelagem dimensional, utilizando dados sintéticos, sem informações ou materiais confidenciais da empresa.
 
-## Projeto complementar
+### [Integração e preparação de dados de vendas](https://github.com/leomtsantos/sales-data-pipeline)
 
-**[Sales Data Pipeline](https://github.com/leomtsantos/sales-data-pipeline)** — Preparação de dados de vendas para análise com Python, SQL, PostgreSQL e dbt. Inclui organização em camadas, testes de qualidade e controle de duplicação nas cargas.
+Pipeline desenvolvido com Python, SQL, PostgreSQL e dbt para integrar, tratar e disponibilizar dados de vendas para análise. Inclui organização em camadas, testes de qualidade e controle de duplicação nas cargas.
 
 [LinkedIn](https://www.linkedin.com/in/leonardo-moutinho-santos-9363aa430/)
