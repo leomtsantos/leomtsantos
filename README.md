@@ -10,7 +10,7 @@ I use Power BI, Excel and SQL for data preparation and analysis, and Python for 
 
 I hold a degree in Information Security from Senac São Paulo.
 
-## Projects
+## Featured Projects
 
 ### [Retail Execution Analytics](https://github.com/leomtsantos/retail-execution-analytics)
 
@@ -21,5 +21,10 @@ Built with Power BI, Power Query, DAX and dimensional modeling using synthetic d
 ### [Sales Data Pipeline](https://github.com/leomtsantos/sales-data-pipeline)
 
 A pipeline built with Python, SQL, PostgreSQL and dbt to integrate, transform and prepare sales data for analysis, including layered models, data quality tests and duplicate prevention.
+
+## Additional Projects
+
+- **Weather Airflow Pipeline** — API integration and data orchestration with Python, Airflow and PostgreSQL.
+- **AWS Data Lake** — Data processing and cloud storage with S3, PySpark, Glue and Athena.
 
 [LinkedIn](https://www.linkedin.com/in/leonardo-moutinho-santos-9363aa430/)
