@@ -1,25 +1,25 @@
-# Olá, eu sou o Léo
+**English** | [Português (BR)](README.pt-BR.md)
 
-Trabalho com Business Intelligence, análise de dados e automação de processos. Tenho mais de dois anos de experiência na área, atuando com tratamento de bases, desenvolvimento de dashboards e acompanhamento de indicadores.
+# Hi, I'm Léo
 
-Na EVER Trade Marketing, trabalhei com dados da operação da NIVEA/Beiersdorf. Desenvolvi dashboards em Power BI, tratei e validei informações e automatizei rotinas de atualização e consolidação de dados, em contato com equipes de campo e back-office.
+I work with data analytics, business intelligence and process automation. I have over two years of professional experience in data preparation, dashboard development and operational KPI reporting.
 
-Utilizo Power BI, Excel e SQL para tratamento e análise de dados, além de Python para automatizar tarefas e integrar serviços. Também trabalho com Power Query, DAX e modelagem de dados.
+At EVER Trade Marketing, I worked with data from the NIVEA/Beiersdorf operation, developing Power BI dashboards, validating data and automating data consolidation and reporting processes alongside field and back-office teams.
 
-Sou formado em Segurança da Informação pelo Senac São Paulo.
+I use Power BI, Excel and SQL for data preparation and analysis, and Python for automation and service integration. I also work with Power Query, DAX and data modeling. My projects include data integration, pipelines and cloud data processing.
 
-## Projetos
+I hold a degree in Information Security from Senac São Paulo.
 
-### [Análise de execução no varejo](https://github.com/leomtsantos/retail-execution-analytics)
+## Projects
 
-Case desenvolvido a partir de um problema que conheci trabalhando com BI em Trade Marketing.
+### [Retail Execution Analytics](https://github.com/leomtsantos/retail-execution-analytics)
 
-O relatório compara o planejado com o executado e permite investigar desvios por tarefa, regional, canal e causa. Reúne uma visão executiva e uma página de análise dos gaps.
+A BI project based on a business problem I encountered in trade marketing. The report compares planned and actual retail execution and investigates gaps by task, region, channel and cause, with an executive overview and a detailed gap analysis.
 
-Foi desenvolvido em Power BI, com Power Query, DAX e modelagem dimensional, utilizando dados sintéticos, sem informações ou materiais confidenciais da empresa.
+Built with Power BI, Power Query, DAX and dimensional modeling using synthetic data, without confidential company information or materials.
 
-### [Integração e preparação de dados de vendas](https://github.com/leomtsantos/sales-data-pipeline)
+### [Sales Data Pipeline](https://github.com/leomtsantos/sales-data-pipeline)
 
-Pipeline desenvolvido com Python, SQL, PostgreSQL e dbt para integrar, tratar e disponibilizar dados de vendas para análise. Inclui organização em camadas, testes de qualidade e controle de duplicação nas cargas.
+A pipeline built with Python, SQL, PostgreSQL and dbt to integrate, transform and prepare sales data for analysis, including layered models, data quality tests and duplicate prevention.
 
 [LinkedIn](https://www.linkedin.com/in/leonardo-moutinho-santos-9363aa430/)
