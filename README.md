@@ -27,4 +27,4 @@ A pipeline built with Python, SQL, PostgreSQL and dbt to integrate, transform an
 - [Weather Airflow Pipeline](https://github.com/leomtsantos/weather-airflow-pipeline) — API integration and data orchestration with Python, Airflow and PostgreSQL.
 - [AWS Data Lake](https://github.com/leomtsantos/simple-aws-data-lake) — Data processing and cloud storage with S3, PySpark, Glue and Athena.
 
-[LinkedIn](https://www.linkedin.com/in/leomtsantos/)
+[LinkedIn](https://www.linkedin.com/in/leomtsantos/) | 🌐 [Professional Portfolio](https://leomtsantos.github.io)
