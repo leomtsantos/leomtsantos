@@ -10,7 +10,7 @@ Utilizo Power BI, Excel e SQL para tratamento e análise de dados, além de Pyth
 
 Sou formado em Segurança da Informação pelo Senac São Paulo.
 
-## Projetos
+## Projetos em destaque
 
 ### [Análise de execução no varejo](https://github.com/leomtsantos/retail-execution-analytics)
 
@@ -23,5 +23,10 @@ Foi desenvolvido em Power BI, com Power Query, DAX e modelagem dimensional, util
 ### [Integração e preparação de dados de vendas](https://github.com/leomtsantos/sales-data-pipeline)
 
 Pipeline desenvolvido com Python, SQL, PostgreSQL e dbt para integrar, tratar e disponibilizar dados de vendas para análise. Inclui organização em camadas, testes de qualidade e controle de duplicação nas cargas.
+
+## Outros projetos
+
+- **Pipeline de dados meteorológicos** — Integração de API e orquestração de dados com Python, Airflow e PostgreSQL.
+- **Data Lake na AWS** — Processamento e armazenamento de dados em nuvem com S3, PySpark, Glue e Athena.
 
 [LinkedIn](https://www.linkedin.com/in/leonardo-moutinho-santos-9363aa430/)
