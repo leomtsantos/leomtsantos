@@ -29,4 +29,4 @@ Pipeline desenvolvido com Python, SQL, PostgreSQL e dbt para integrar, tratar e 
 - **Pipeline de dados meteorológicos** — Integração de API e orquestração de dados com Python, Airflow e PostgreSQL.
 - **Data Lake na AWS** — Processamento e armazenamento de dados em nuvem com S3, PySpark, Glue e Athena.
 
-[LinkedIn](https://www.linkedin.com/in/leonardo-moutinho-santos-9363aa430/)
+[LinkedIn](https://www.linkedin.com/in/leomtsantos/)
